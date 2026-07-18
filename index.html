@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>CORVOS 2°DS - Adivinhe a Senha</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="arcade-wrapper">
+  <img class="arcade-bg" src="img/base/arcade.png" alt="Arcade Machine">
+
+  <div class="overlay">
+
+    <div class="digits-area">
+      <input maxlength="1" class="digit-input" inputmode="numeric" autocomplete="off">
+      <input maxlength="1" class="digit-input" inputmode="numeric" autocomplete="off">
+      <input maxlength="1" class="digit-input" inputmode="numeric" autocomplete="off">
+      <input maxlength="1" class="digit-input" inputmode="numeric" autocomplete="off">
+    </div>
+
+    <div class="tentativa-wrapper">
+      <img class="tentativa-img" src="img/base/tentativa.png" alt="Tentativa">
+      <span class="tentativa-num" id="tentativa">0</span>
+    </div>
+
+    <div class="buttons-area">
+      <img src="img/botões/verificar.png"
+           data-normal="img/botões/verificar.png"
+           data-pressed="img/botões/verificar_pressed.png"
+           class="btn-real" id="btnVerificar" alt="Verificar">
+      <img src="img/botões/limpar.png"
+           data-normal="img/botões/limpar.png"
+           data-pressed="img/botões/limpar_pressed.png"
+           class="btn-real" id="btnLimpar" alt="Limpar">
+      <img src="img/botões/pista.png"
+           data-normal="img/botões/pista.png"
+           data-pressed="img/botões/pista_pressed.png"
+           class="btn-real" id="btnPista" alt="Pista">
+    </div>
+
+    <div class="pista-texto" id="pistaTexto"></div>
+
+    <img class="joystick-img" id="joystick"
+         src="img/joystick/mov-reto.png"
+         alt="Joystick">
+
+    <img class="corvo" id="corvo" src="img/aiPnrv.gif" alt="Corvo">
+
+    <div class="tela-vitoria" id="telaVitoria">
+      <img src="img/vitoria.png" class="img-vitoria" alt="Vitória">
+      <div class="vitoria-tentativas" id="vitoriaTentativas"></div>
+    </div>
+
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
